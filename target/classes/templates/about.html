@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Gift Customization Platform</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            padding-top: 70px;
+        }
+
+        .navbar {
+            background: linear-gradient(45deg, #2193b0, #6dd5ed) !important;
+            padding: 1rem 2rem;
+        }
+
+        .navbar-brand, .nav-link {
+            color: #fff !important;
+        }
+
+        .about-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .about-image {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .feature-card {
+            padding: 30px;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: #2193b0;
+            margin-bottom: 20px;
+        }
+
+        .team-section {
+            padding: 80px 0;
+        }
+
+        .team-member {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .social-icons a {
+            color: #2193b0;
+            margin: 0 10px;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #6dd5ed;
+        }
+
+        .large-icon {
+            font-size: 200px;
+            color: #2193b0;
+            transition: all 0.5s ease;
+        }
+
+        .large-icon:hover {
+            color: #6dd5ed;
+            transform: scale(1.1);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .floating-icon {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .team-icon {
+            font-size: 100px;
+            color: #2193b0;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .team-icon:hover {
+            color: #6dd5ed;
+            transform: rotate(360deg);
+        }
+
+        .icon-cluster {
+            position: relative;
+            text-align: center;
+        }
+
+        .secondary-icon {
+            font-size: 80px;
+            color: #2193b0;
+            position: absolute;
+            opacity: 0.7;
+            transition: all 0.5s ease;
+        }
+
+        .secondary-icon:hover {
+            color: #6dd5ed;
+            transform: scale(1.1);
+        }
+
+        .top-right {
+            top: 0;
+            right: 20%;
+            animation: float 3s ease-in-out infinite 0.5s;
+        }
+
+        .bottom-left {
+            bottom: 0;
+            left: 20%;
+            animation: float 3s ease-in-out infinite 1s;
+        }
+
+        .bottom-right {
+            bottom: 0;
+            right: 20%;
+            animation: float 3s ease-in-out infinite 1.5s;
+        }
+
+        .heading-primary {
+            color: #2193b0;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .heading-secondary {
+            color: #1a7289;
+            font-weight: 700;
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .heading-accent {
+            color: #156478;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .heading-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(45deg, #2193b0, #6dd5ed);
+            border-radius: 2px;
+        }
+
+        .stats-number {
+            font-weight: 800;
+            color: #2193b0;
+            font-size: 2.5rem;
+        }
+
+        .stats-label {
+            color: #156478;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar (same as home.html) -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="/">
+            <i class="fas fa-gift me-2"></i>
+            <span>Gift Customization</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">
+                        <i class="fas fa-home me-2"></i>Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/about">
+                        <i class="fas fa-info-circle me-2"></i>About
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact">
+                        <i class="fas fa-envelope me-2"></i>Contact
+                    </a>
+                </li>
+                <li class="nav-item" th:if="${loggedin == true}">
+                    <a class="nav-link" href="/shopnow">
+                        <i class="fas fa-shopping-cart me-2"></i>Shop
+                    </a>
+                </li>
+                <li class="nav-item" th:if="${loggedin == true}">
+                    <a class="nav-link" href="/customerorders">
+                        <i class="fas fa-box me-2"></i>Orders
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- About Hero Section -->
+<section class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h1 class="display-4 mb-4 heading-primary heading-underline">About Our Platform</h1>
+                <p class="lead mb-4">We're passionate about making gift-giving more personal and meaningful.</p>
+                <p class="mb-4">Our platform connects creative gift shop owners with customers looking for unique, personalized gifts. We believe that every gift should tell a story and create lasting memories.</p>
+                <div class="d-flex align-items-center">
+                    <div class="me-4">
+                        <h3 class="mb-0 stats-number">1000+</h3>
+                        <p class="mb-0 stats-label">Happy Customers</p>
+                    </div>
+                    <div class="me-4">
+                        <h3 class="mb-0 stats-number">500+</h3>
+                        <p class="mb-0 stats-label">Gift Shops</p>
+                    </div>
+                    <div>
+                        <h3 class="mb-0 stats-number">5000+</h3>
+                        <p class="mb-0 stats-label">Gifts Delivered</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="icon-cluster">
+                    <i class="fas fa-gift large-icon floating-icon"></i>
+                    <i class="fas fa-heart secondary-icon top-right"></i>
+                    <i class="fas fa-star secondary-icon bottom-left"></i>
+                    <i class="fas fa-magic secondary-icon bottom-right"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 heading-secondary heading-underline">Why Choose Us</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-paint-brush feature-icon"></i>
+                    <h3>Customization</h3>
+                    <p>Create unique gifts that perfectly match your vision with our easy-to-use customization tools.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-truck feature-icon"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Reliable shipping and tracking to ensure your personalized gifts arrive on time.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is always here to help with any questions or concerns.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Mission Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+                <i class="fas fa-bullseye large-icon floating-icon"></i>
+            </div>
+            <div class="col-lg-6">
+                <h2 class="mb-4 heading-secondary heading-underline">Our Mission</h2>
+                <p class="lead mb-4">To revolutionize the gift-giving experience by making personalization accessible and meaningful.</p>
+                <ul class="list-unstyled">
+                    <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Support local gift shops and artisans</li>
+                    <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Provide high-quality customization options</li>
+                    <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Ensure customer satisfaction</li>
+                    <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Create memorable gift-giving experiences</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="team-section">
+    <div class="container">
+        <h2 class="text-center mb-5 heading-accent heading-underline">Meet Our Team</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="team-member">
+                    <i class="fas fa-user-tie team-icon"></i>
+                    <h4>CH.HARSHINI</h4>
+                    <p class="text-muted">Founder & CEO</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="team-member">
+                    <i class="fas fa-user-edit team-icon"></i>
+                    <h4>CH.DIVYA</h4>
+                    <p class="text-muted">Creative Director</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="team-member">
+                    <i class="fas fa-user-cog team-icon"></i>
+                    <h4>CH.KAVYA</h4>
+                    <p class="text-muted">Head of Operations</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-light py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="mb-0">&copy; 2024 Gift Customization Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html> 

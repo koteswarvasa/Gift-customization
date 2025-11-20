@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customize Your Gift</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 3rem 2rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            animation: containerFadeIn 0.8s ease-out;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            color: #fff;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .header h1 i {
+            font-size: 2.8rem;
+            color: #FFE66D;
+            animation: bounce 2s infinite;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: cardFadeIn 0.5s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .card:nth-child(1) { animation-delay: 0.2s; }
+        .card:nth-child(2) { animation-delay: 0.4s; }
+        .card:nth-child(3) { animation-delay: 0.6s; }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card i {
+            font-size: 3rem;
+            color: #FF6B6B;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover i {
+            transform: scale(1.1);
+            color: #4ECDC4;
+        }
+
+        .card h2 {
+            font-size: 1.8rem;
+            color: #2D3436;
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #636E72;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .customize-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(45deg, #FF6B6B, #FF8B8B);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .customize-btn:hover {
+            background: linear-gradient(45deg, #4ECDC4, #2FBE9F);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(78, 205, 196, 0.4);
+        }
+
+        @keyframes containerFadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes cardFadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 2rem 1rem; }
+            .header h1 { font-size: 2.5rem; }
+            .card { padding: 1.5rem; }
+        }
+
+        .back-button-container {
+            text-align: center;
+            margin-top: 3rem;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(45deg, #FF6B6B, #FF8B8B);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .back-button:hover {
+            background: linear-gradient(45deg, #4ECDC4, #2FBE9F);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.4);
+        }
+
+        .back-button i {
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .back-button:hover i {
+            transform: translateX(-5px);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-magic"></i>Customize Your Gift</h1>
+            <p>Choose what you'd like to customize and make it uniquely yours</p>
+        </div>
+        <div class="card-container">
+            <div class="card">
+                <i class="fas fa-tshirt"></i>
+                <h2>T-shirt Design</h2>
+                <p>Create your own unique T-shirt design with custom graphics, text, and colors for any occasion!</p>
+                <a href="/customizetshirt" class="customize-btn">
+                    <i class="fas fa-palette"></i>
+                    Design T-shirt
+                </a>
+            </div>
+            <div class="card">
+                <i class="fas fa-coffee"></i>
+                <h2>Custom Mug</h2>
+                <p>Add a personal touch to your mug with photos, messages, or artwork that means something special.</p>
+                <a href="/customizemug" class="customize-btn">
+                    <i class="fas fa-paint-brush"></i>
+                    Design Mug
+                </a>
+            </div>
+            <div class="card">
+                <i class="fas fa-image"></i>
+                <h2>Photo Frame</h2>
+                <p>Design a beautiful frame to showcase and preserve your precious memories in style.</p>
+                <a href="/customizeframe" class="customize-btn">
+                    <i class="fas fa-crop-alt"></i>
+                    Design Frame
+                </a>
+            </div>
+        </div>
+        <div class="back-button-container">
+            <a href="/displayshops" class="back-button">
+                <i class="fas fa-arrow-left"></i>
+                Back 
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>
